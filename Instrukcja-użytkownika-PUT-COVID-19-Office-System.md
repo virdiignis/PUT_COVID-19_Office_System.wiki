@@ -8,6 +8,7 @@
 * [Pokoje izolacji](#pokoje-izolacji)
 * [Raporty](#raporty)
 * [Dodawanie nowych elementów do list rozwijanych](#dodawanie-nowych-elementów-do-list-rozwijanych)
+* [Za co jest odpowiedzialny operator systemu?](#za-co-jest-odpowiedzialny-operator-systemu)
 
 
 ## Dashboard
@@ -273,3 +274,27 @@ Więcej informacji można znaleźć pod linkiem https://bip.put.poznan.pl/pl/str
 
 Po uzupełnieniu powyższych pól należy kliknąć „Dodaj”. Lista zaktualizuje się.
 Jeśli się nie zaktualizowała [<ins>to wiedz, że coś się dzieje</ins>](https://github.com/virdiignis/PUT_COVID-19_Office_System/issues).
+
+
+## Za co jest odpowiedzialny operator systemu?
+System ma na celu ustruktouryzować informacje przetwarzane przez biuro i ułatwić raportowanie.
+W pewnym stopniu automatyzuje niektóre zadania, i zbiera w jedno miejsce wiele narzędzi,
+wcześniej porozrzucanych po różnych miejscach.
+Niemniej, **najważniejszy w systemie jest operator**.
+Ze względu na to, że zbyt generalne założenia przy automatyzacji mogą powodować pojawienie się w raportach błędnych danych
+bez wiedzy operatora, część zadań, które można poddać automatyzacji, celowo pozostawiono w gestii operatora.  
+Są to przede wszystkim:
+* **Aktualizacje stanu zdrowia** – każda osoba posiada *stan zdrowia* widoczny w wielu miejscach platformy.
+System w niektórych przypadkach przypomnia o takiej konieczności, jednak **obowiązkiem operatora jest ustalanie i aktualizowanie tego stanu**.
+W szczególności należy z dużą uwagą ustawiać stan początkowy, w razie potrzeby prosić o uzupełnienie informacji o tym stanie i aktualizować go w późniejszym czasie,
+a także dowiadywać się po zakończonych izolacjach o obecny status objętych nimi osób, i ich stan zdrowia aktualizować.
+
+* **Stan pokoi izolacji w DS4** – ponieważ dane w tej części platformy mają odzwierciedlać stan faktyczny,
+lokatorzy nie są automatycznie „wyprowadzani” z DS4 po zakończeniu izolacji. **To operator musi zaktualizować stan osobowy**,
+kiedy osoba po zakończonej izolacji faktycznie zmieni miejsce pobytu. Podobnie ma się sprawa z osobami wprowadzanymi do DS,
+i ze stanem czystości pokoi.
+
+* **Wprowadzanie działań** – część działań, np. dotyczących przejęcia zmian, a także tworzenia, zamykania spraw,
+dodawania osób itp. tworzy się automatycznie. Jednak wszystkie działania wykonane w rzeczywistym świecie należy do platformy
+wprowadzić ręcznie. Podobnie należy odnotować emaile i telefony dotyczące danych spraw.
+
