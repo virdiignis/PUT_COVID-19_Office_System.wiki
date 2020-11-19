@@ -66,7 +66,7 @@ więc dobrze, aby dość dokładnie określał o co chodziło, i co zostało zro
 
 Po uzupełnieniu powyższych pól należy kliknąć „Dodaj”.
 Powiadomienie pojawi się na liście powiadomień, a także na górze zakładki „Dashboard”.
-Jeśli się nie pojawiło, <ins>to wiedz, że coś się dzieje.</ins>
+Jeśli się nie pojawiło, [<ins>to wiedz, że coś się dzieje</ins>.](https://github.com/virdiignis/PUT_COVID-19_Office_System/issues)
 
 ## Działania
 Zakładka „Działania” służy do przeglądania wszystkich pojedynczych działań wykonanych
@@ -96,7 +96,7 @@ Jest to główne pole wyświetlane w raportach, więc powinno zawierać sensowny
 
 Po uzupełnieniu powyższych pól należy kliknąć „Dodaj”.
 Działanie pojawi się na liście działań, a także na liście w zakładce „Dashboard”.
-Jeśli się nie pojawiło, <ins>to wiedz, że coś się dzieje.</ins>
+Jeśli się nie pojawiło, [<ins>to wiedz, że coś się dzieje</ins>.](https://github.com/virdiignis/PUT_COVID-19_Office_System/issues)
 
 ## Sprawy
 Wokół *spraw* powinna obracać się większość działań w platformie.
